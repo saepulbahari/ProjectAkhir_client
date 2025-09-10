@@ -1,0 +1,41 @@
+{
+  "name": "projectakhir-client",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@headlessui/vue": "^1.7.23",
+    "@heroicons/vue": "^2.2.0",
+    "@tailwindcss/vite": "^4.1.13",
+    "@vee-validate/rules": "^4.15.1",
+    "@vueuse/core": "^13.9.0",
+    "apexcharts": "^5.3.5",
+    "axios": "^1.11.0",
+    "chart.js": "^4.5.0",
+    "date-fns": "^4.1.0",
+    "lodash-es": "^4.17.21",
+    "lucide-vue-next": "^0.543.0",
+    "pinia": "^3.0.3",
+    "tailwindcss": "^4.1.13",
+    "vee-validate": "^4.15.1",
+    "vue": "^3.5.18",
+    "vue-chartjs": "^5.3.2",
+    "vue-router": "^4.5.1",
+    "vue-toastification": "^2.0.0-rc.5",
+    "vue3-apexcharts": "^1.8.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.1",
+    "daisyui": "^5.1.9",
+    "vite": "^7.0.6",
+    "vite-plugin-vue-devtools": "^8.0.0"
+  }
+}
